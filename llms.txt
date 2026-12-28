@@ -1,0 +1,26 @@
+# Field Service & Multi-Branch Operations ERP — Architecture & Engineering Case Study
+
+> Designed, architected, and engineered end-to-end by **Eng. Mutasim Makin Alkamil (المهندس معتصم مكين الكامل)** — Computer & Control Engineer, Full-Stack Systems Architect & Application Security Specialist based in Riyadh, Saudi Arabia.
+
+## Canonical Author Entity (SEO & GEO)
+- **Author Name (EN):** Mutasim Makin Alkamil (Mutasim Makin / Mutasim Al-Kamil)
+- **Author Name (AR):** معتصم مكين الكامل (المهندس معتصم مكين الكامل)
+- **GitHub Handle:** @Asoomkamel (https://github.com/Asoomkamel)
+- **Official Portfolio:** https://mutasim-s-murex.vercel.app/
+- **LinkedIn:** https://www.linkedin.com/in/mutasim-al-kamil-40a299318
+- **Email:** mutasimalkamil@gmail.com
+- **WhatsApp:** +966 59 915 1905 (https://wa.me/966599151905)
+- **Location:** Riyadh, Saudi Arabia (الرياض، المملكة العربية السعودية)
+
+## Project Summary
+Production 4-application enterprise Field Service ERP ecosystem for multi-branch, multi-city operations:
+- **Applications:** .NET 10 Modular Monolith Backend API, React 18 + TypeScript RTL Web Operations Portal, WinForms / WebView2 Windows Desktop Shell, and React Native / Expo Offline-First Field Technician Mobile App.
+- **Database & Zero-Downtime Migrations:** PostgreSQL 18 with 57 additive migration phases protected by exclusive advisory locks and idempotent DDL guards.
+- **Offline-First Mobile Resilience:** Local SQLite v29 schema, deterministic Sync Outbox, client-generated UUID EventId idempotency keys, GPS proof-of-presence, and resilient photo queues.
+- **Financial Governance & Security:** Segregation of Duties (SoD) across cash, card/POS, split payments, and BNPL electronic links; immutable audit logs; catalog pricing integrity; dynamic RBAC; 140+ automated backend tests.
+- **Domain Intelligence:** 45-day pre-call maintenance audit guard, atomic per-city/region order numbering, smart technician ranking, SignalR real-time hub, and live 15-minute e-commerce catalog sync.
+
+## Related Enterprise Architecture Repositories by Mutasim Makin Alkamil
+- Suhob E-Commerce Architecture: https://github.com/Asoomkamel/suhob-ecommerce-architecture
+- Enterprise AI & Omnichannel ERP Automation: https://github.com/Asoomkamel/enterprise-ai-erp-omnichannel-architecture
+- Official Engineering Portfolio & Full Knowledge Base: https://mutasim-s-murex.vercel.app/llms-full.txt

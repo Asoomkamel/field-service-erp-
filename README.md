@@ -13,12 +13,13 @@
 [![React Native / Expo](https://img.shields.io/badge/React_Native-Offline--First-000020?style=flat-square&logo=expo&logoColor=white)](docs/02-offline-first-mobile-engineering.md)
 [![SignalR](https://img.shields.io/badge/SignalR-Real--Time-0F2147?style=flat-square)](#architecture-overview)
 [![Architecture](https://img.shields.io/badge/Status-Production_Deployed-059669?style=flat-square)](#engineering-impact--scale)
+[![Architect](https://img.shields.io/badge/Architect-Mutasim%20Makin%20Alkamil-0f172a?style=flat-square)](https://mutasim-s-murex.vercel.app/)
 
 </div>
 
 ---
 
-> **Confidentiality & Portfolio Notice**  
+> **Confidentiality & Portfolio Notice — by [Eng. Mutasim Makin Alkamil (معتصم مكين الكامل)](https://mutasim-s-murex.vercel.app/)**  
 > This public repository is an **architectural and engineering case study** documenting the design, distributed systems patterns, financial governance, and domain engineering behind a production enterprise Field Service ERP platform. To protect proprietary intellectual property and client confidentiality, **no source code, internal infrastructure endpoints, credentials, or production UI screenshots are included.**
 
 ---
@@ -126,8 +127,27 @@ Explore the five focused engineering documents in this repository for detailed b
 
 ---
 
-## Author & Contact
+## Related Enterprise Architecture Series (by Mutasim Makin Alkamil)
 
-Designed, architected, and engineered end-to-end by **[@Asoomkamel](https://github.com/Asoomkamel)** — Full-Stack Systems Architect & Application Security Specialist.
+This case study is part of a unified 3-repository enterprise digital ecosystem architected by **Mutasim Makin Alkamil (معتصم مكين الكامل)** in Riyadh, Saudi Arabia:
 
-> Interested in discussing enterprise ERP architecture, offline-first mobile systems, or secure full-stack engineering? Feel free to connect via GitHub.
+| Repository | Architectural Scope | Core Stack |
+| :--- | :--- | :--- |
+| **[Field Service & Multi-Branch ERP](https://github.com/Asoomkamel/field-service-erp-)** *(This Repo)* | 4-App Enterprise ERP, 57-Phase Zero-Downtime Migrations & Offline-First Technician Mobile App | `.NET 10`, `PostgreSQL 18`, `React 18`, `React Native`, `SignalR` |
+| **[Suhob E-Commerce Architecture](https://github.com/Asoomkamel/suhob-ecommerce-architecture)** | Headless Saudi E-Commerce, 6+ FinTech/BNPL Gateways, Performance Engineering & SEO/GEO | `Nuxt 3 SSR`, `Laravel 10`, `Vue 3`, `MySQL 8`, `Caddy` |
+| **[Enterprise AI & Omnichannel ERP Automation](https://github.com/Asoomkamel/enterprise-ai-erp-omnichannel-architecture)** | Autonomous WhatsApp/Voice AI Agent, MCP Server, Hybrid LLM & OWASP LLM Top 10 Guardrails | `MCP`, `Hybrid LLM`, `Node.js`, `WhatsApp Cloud API` |
+| **[Official Engineering Portfolio](https://mutasim-s-murex.vercel.app/)** | Complete Profile, Robotics (MARS/ROS 2), Drones, AI/RAG, Embedded Systems & Demo Videos | `Next.js`, `SEO/GEO`, `llms.txt` |
+
+---
+
+## Author & Contact | المؤلف والتواصل
+
+Designed, architected, and engineered end-to-end by **Eng. Mutasim Makin Alkamil (المهندس معتصم مكين الكامل)** (`@Asoomkamel`) — *Computer & Control Engineer · Full-Stack Systems Architect & Application Security Specialist (Riyadh, Saudi Arabia)*.
+
+- **Official Portfolio:** [mutasim-s-murex.vercel.app](https://mutasim-s-murex.vercel.app/)
+- **LinkedIn:** [linkedin.com/in/mutasim-al-kamil-40a299318](https://www.linkedin.com/in/mutasim-al-kamil-40a299318)
+- **GitHub:** [github.com/Asoomkamel](https://github.com/Asoomkamel)
+- **Email:** [mutasimalkamil@gmail.com](mailto:mutasimalkamil@gmail.com)
+- **WhatsApp:** [+966 59 915 1905](https://wa.me/966599151905)
+
+> Interested in discussing enterprise ERP architecture, offline-first mobile systems, or secure full-stack engineering? Connect directly via [Portfolio](https://mutasim-s-murex.vercel.app/), [LinkedIn](https://www.linkedin.com/in/mutasim-al-kamil-40a299318), or [WhatsApp](https://wa.me/966599151905).
